@@ -1,0 +1,1 @@
+Offline Japanese reminder that skips holidays and custom days off.

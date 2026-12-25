@@ -1,0 +1,1 @@
+Initial release: Japanese holidays, exception calendar, category-based reminders and pauses, and settings backup.

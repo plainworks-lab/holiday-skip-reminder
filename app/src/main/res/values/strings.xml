@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">休日スキップリマインダー</string>
+    <string name="app_version_details">バージョン %1$s（ビルド番号 %2$d）</string>
+    <string name="app_build_date">リリース日：%1$s</string>
+    <string name="commute_setup_title">設定例：土日祝休みの通勤</string>
+    <string name="commute_setup_scenario">架空の設定例：8:05の電車に乗り、8:35に乗り換える場合。</string>
+    <string name="commute_setup_category">① この画面で「通勤」カテゴリーを追加。「完了ボタンを付ける」はオフにすると、通知だけで催促はありません。</string>
+    <string name="commute_setup_days_off">② 「はじめての設定」に戻って「休日を設定する」を開き、土曜・日曜と「祝日も休日扱いにする」をオンにします。</string>
+    <string name="commute_setup_reminders">③ 「予定」の「リマインダーを追加」から、カテゴリーを「通勤」にして２件を登録：8:00「電車に乗る」、8:30「乗り換え」。</string>
+    <string name="commute_setup_days_and_times">２件とも「曜日ごとに変える」をオンにして、月曜から金曜に時刻を入れます。「休日・祝日・休暇」は空欄にすると、休みの日は鳴りません。</string>
+    <string name="health_setup_title">設定例：服薬・血圧測定</string>
+    <string name="health_setup_example">「服薬」や「血圧測定」のカテゴリーで「完了ボタンを付ける」をオンにすると、完了するまで催促します。毎日同じ時刻なら、予定の「共通の時刻」に登録できます。</string>
+    <string name="setup_motivation_title">このアプリを作った理由</string>
+    <string name="setup_motivation_reason">平日には、通勤などの決まったルーティンがあります。ところが、休日にもいつもと同じ通知が届くことに、ちょっとしたストレスを感じていました。</string>
+    <string name="setup_motivation_goal">必要な日だけ、必要なことを知らせてくれる。そんなリマインダーが欲しくて、このアプリを作りました。</string>
+    <string name="calendar_holiday_policy">日本の祝日は現行の祝日法に基づき、振替休日なども自動判定します。2028～2050年の春分・秋分には国立天文台の予測日を使用します（正式決定前）。2051年以降の春分・秋分は更新または日別設定が必要です。</string>
+    <string name="calendar_holiday_feedback">祝日法の改正や特例による変更があった場合は、配布元のGitHubリポジトリのIssuesから、更新のご要望をお寄せください。</string>
+</resources>
